@@ -1,0 +1,38 @@
+# Fake News Detection - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core data processing
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Machine Learning
+scikit-learn>=1.1.0
+
+# Text processing
+regex>=2022.9.0
+
+# Visualization
+seaborn>=0.12.0
+matplotlib>=3.6.0
+
+# Model persistence
+joblib>=1.2.0
+
+# Web framework (for FastAPI)
+fastapi>=0.95.0
+uvicorn>=0.21.0
+python-multipart>=0.0.6
+
+# Streamlit GUI
+streamlit>=1.22.0
+
+# HTTP requests (for API calls)
+httpx>=0.24.0
+
+# Development tools (optional)
+jupyter>=1.0.0
+ipython>=8.0.0
+
+# Testing (optional)
+pytest>=7.3.0
+pytest-cov>=4.1.0
